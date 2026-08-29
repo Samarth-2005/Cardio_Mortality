@@ -1,0 +1,21 @@
+# Node / frontend
+node_modules/
+frontend/dist/
+frontend/.env
+frontend/.env.local
+
+# Python / ML
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+ml/*.csv
+ml/*.h5
+ml/*.pkl
+ml/venv/
+
+# Supabase
+supabase/.temp/
+
+# OS
+.DS_Store
+Thumbs.db
